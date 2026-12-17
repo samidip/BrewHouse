@@ -45,3 +45,7 @@ To see the fold states, run the app on an iPhone Duo simulator, then fold, unfol
 ## Built with
 
 Uno Platform single project · MVUX · Uno.Extensions Navigation · Uno Toolkit · Uno Simple theme (light and dark)
+
+## License
+
+[MIT](LICENSE)
